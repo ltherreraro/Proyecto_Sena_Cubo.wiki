@@ -14,13 +14,20 @@
 - Finalmente esta información se enviara a los servo motores que realizarán los movimientos correspondientes.
 
 ## Descripción de perifericos del sistema
-- Servomotor: Se escogió un servomotor futaba 3003 de continua rotación (180°). Los servos se controlan aplicando una señal PWM por su cable de control. Para posicionar el servo hay que aplicar una señal periódica, de 50Hz (20ms de periodo). La anchura del pulso determina la posición del servo. Si la anchura es de 2.3ms, el servo se sitúa en un extremo y si la anchura es de 0.3ms se sitúa en el opuesto.
-
+- Servomotor: Se escogió un servomotor SG90 de continua rotación (180°). Los servos se controlan aplicando una señal PWM por su cable de control. Para posicionar el servo hay que aplicar una señal periódica, de 50Hz (20ms de periodo). La anchura del pulso determina la posición del servo. Si la anchura es de 2.3ms, el servo se sitúa en un extremo y si la anchura es de 0.3ms se sitúa en el opuesto.
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/controlservo.jpg)
+
+<img width="259" alt="screenshot 2018-06-07 at 12 15 45" src="https://user-images.githubusercontent.com/24497588/41115319-c1612b3e-6a4c-11e8-97ab-3ea0186c84c5.png">
+
+* Referencia: SG90
+* Protocolo de comunicación: PWM
+* Datasheet: http://www.mactronica.com.co/servomotor-micro-servo-sg90-trower-pro-12882802xJM
+* Precio (unidad): COP 7,000
+* Enlace de compra: http://www.mactronica.com.co/servomotor-micro-servo-sg90-trower-pro-12882802xJM
 
 - Camara: Se escogió una camara OV7670 una camara de 2MP que provee una salida de 8 bits en 6 diferentes formatos (UXGA, SVGA,CIF, RAW, RGB 565/555 ) y  se comunica a través de puerto serial siendo una Serial Camera Control Bus (SCCB)
 ## Descripción Diagrama estructural  (in/out)
-SERVOMOTOR FUTABA 3003
+SERVOMOTOR SG90
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/bloqueservos.jpg)
 
@@ -34,7 +41,7 @@ FIFO
 
 ## Descripción de la caja Funcional  (in/out)
 
-SERVOMOTOR FUTABA 3003
+SERVOMOTOR SG90
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servo.png)
 
@@ -42,15 +49,6 @@ CAMARA MOSFET OV2640
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/camara.png)
 
-
-WIFI: MRF24WG0MA/MB
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Bloques%20Wifi%20Interno.JPG)
-
-Micro SD
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Bloqmemory.png)
-## Mapa de memoria:
 
 Camara
 
@@ -61,17 +59,6 @@ Servo Motores
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/MEMOP.png)
 
-
-
-
-WIFI: MRF24WG0MA/MB
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/MapaMemoria%20WIFI.JPG)
-
-
-Micro SD
-
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/mapamemoria.PNG)
 
 Conexion mediante puente Wishbone
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/wishbourne.png)
