@@ -1,7 +1,7 @@
 AUTOR: Lisseth Tatiana Herrera Rosero ltherrera61@misena.edu.co
 
 ## Funcion general del sistema:
-- Por medio de la cámara OV2640 se tomara las 6 caras del cubo rubik, con estas imágenes se determinara el color y ubicación de cada una de las piezas del cubo.
+- Por medio de la cámara OV7670 se tomara las 6 caras del cubo rubik, con estas imágenes se determinara el color y ubicación de cada una de las piezas del cubo.
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/cubeclean.gif)
 
