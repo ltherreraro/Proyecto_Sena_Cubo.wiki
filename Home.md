@@ -74,4 +74,5 @@ Servo Motores
 
 
 ## Cronograma De Trabajo
+![](https://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/crono.jpeg)
 
