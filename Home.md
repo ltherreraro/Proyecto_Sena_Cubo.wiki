@@ -5,6 +5,11 @@ AUTOR: Lisseth Tatiana Herrera Rosero ltherrera61@misena.edu.co
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/cubeclean.gif)
 
+- Se tendrán 8 motores, 4 de ellos moverán la estructura adelante y atrás, los otros 4 motores moverá las caras del cubo, la estructura individual tendrá el siguiente diseño.
+![](https://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/mont.jpeg)
+- La estructura completa es como se ve en la siguiente imagen.
+![](https://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/montaf.jpeg)
+
 - La información llegará a un computador y se ingresará a el programa Cube explorer 5.13, este programa arrojará un algoritmo (archivo de texto) para resolver el cubo. Se enviaría esta información de regreso a al sistema por comandos UART.
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Memoria.PNG)
