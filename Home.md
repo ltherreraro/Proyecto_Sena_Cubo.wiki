@@ -17,7 +17,7 @@ AUTOR: Lisseth Tatiana Herrera Rosero ltherrera61@misena.edu.co
 
 <img width="259" alt="screenshot 2018-06-07 at 12 15 45" src="https://user-images.githubusercontent.com/24497588/41115319-c1612b3e-6a4c-11e8-97ab-3ea0186c84c5.png">
 
-  ** Referencia: SG90
+  -- Referencia: SG90
   ** Protocolo de comunicación: PWM
 ** Datasheet: http://www.mactronica.com.co/servomotor-micro-servo-sg90-trower-pro-12882802xJM
 ** Precio (unidad): COP 7,000
