@@ -17,18 +17,20 @@ AUTOR: Lisseth Tatiana Herrera Rosero ltherrera61@misena.edu.co
 
 <img width="259" alt="screenshot 2018-06-07 at 12 15 45" src="https://user-images.githubusercontent.com/24497588/41115319-c1612b3e-6a4c-11e8-97ab-3ea0186c84c5.png">
 
-  -- Referencia: SG90
-  -- Protocolo de comunicación: PWM
--- Datasheet: http://www.mactronica.com.co/servomotor-micro-servo-sg90-trower-pro-12882802xJM
--- Precio (unidad): COP 7,000
--- Enlace de compra: http://www.mactronica.com.co/servomotor-micro-servo-sg90-trower-pro-12882802xJM
+ + Referencia: SG90
+  + Protocolo de comunicación: PWM
++ Datasheet: http://www.mactronica.com.co/servomotor-micro-servo-sg90-trower-pro-12882802xJM
++ Precio (unidad): COP 7,000
++ Enlace de compra: http://www.mactronica.com.co/servomotor-micro-servo-sg90-trower-pro-12882802xJM
 
 - Camara: Se escogió una camara OV7670 una camara de 2MP que provee una salida de 8 bits en 6 diferentes formatos (UXGA, SVGA,CIF, RAW, RGB 565/555 ) y  se comunica a través de puerto serial siendo una Serial Camera Control Bus (SCCB). Las fotografías serán tomadas en formato YUV y resolución 640x480 para un total de 307.200 pixeles; su velocidad de funcionamiento estara determinado por la frecuencia de la señal de reloj XCLK, la cual determinara la frecuencia de la señal PCLK, HREF, VSYN. 
 Esta cámara no cuenta con memoria FIFO, por lo cual esta será implementada y diseñada con la ayuda de un computador o comprar una que tiene memoria FIFO.
  
-La camara OV7670DS es un sensor de imagen CMOS de bajo voltaje que ofrece la funcionalidad completa de una cámara VGA de un solo chip y un procesador de imágenes en un paquete de tamaño pequeño.
+     La camara OV7670DS es un sensor de imagen CMOS de bajo voltaje que ofrece la funcionalidad completa de una 
+     cámara VGA de un solo chip y un procesador de imágenes en un paquete de tamaño pequeño.
 
-la cámara proporciona imágenes de 8 bits de fotograma completo, submuestreados o en ventana en una amplia gama de formatos, controlados a través de la interfaz de bus de cámara en serie (SCCB).
+     la cámara proporciona imágenes de 8 bits de fotograma completo, submuestreados o en ventana en una amplia 
+     gama de formatos, controlados a través de la interfaz de bus de cámara en serie (SCCB).
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/CAMARA%20OV7670DS.jpg)
 
 
@@ -57,8 +59,8 @@ CÁMARA OV7670
 
 Conexión mediante puente Wishbone
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/wishbourne.png)
-
-##Dirección Procesador LM32
+**
+## Dirección Procesador LM32
 Cámara
 
 
