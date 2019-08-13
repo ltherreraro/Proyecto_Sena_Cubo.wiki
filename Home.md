@@ -54,12 +54,15 @@ SERVOMOTOR SG90
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servo.png)
 
-CAMARA OV7670
+CÁMARA OV7670
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/camara.png)
 
+Conexión mediante puente Wishbone
+![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/wishbourne.png)
 
-Camara
+#Dirección Procesador LM32
+Cámara
 
 
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/MEMORIAC.png)
@@ -69,8 +72,6 @@ Servo Motores
 ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/MEMOP.png)
 
 
-Conexion mediante puente Wishbone
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/wishbourne.png)
 
 
 ## Cronograma De Trabajo
