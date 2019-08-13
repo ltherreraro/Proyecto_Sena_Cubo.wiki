@@ -74,5 +74,4 @@ Servo Motores
 
 
 ## Cronograma De Trabajo
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/cronograma.JPG)
 
