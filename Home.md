@@ -75,8 +75,6 @@ Servo Motores
   ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/MEMOP.png)
 
 
-
-https://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/mont.jpeg
 ## Cronograma De Trabajo
    ![](https://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/crono.jpeg)
 
