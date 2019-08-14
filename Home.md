@@ -18,7 +18,7 @@ AUTOR: Lisseth Tatiana Herrera Rosero ltherrera61@misena.edu.co
 
 ## Descripción de perifericos del sistema
 - Servomotor: Se escogió un servomotor SG90 de continua rotación (180°). Los servos se controlan aplicando una señal PWM por su cable de control. Para posicionar el servo hay que aplicar una señal periódica, de 50Hz (20ms de periodo). La anchura del pulso determina la posición del servo. Si la anchura es de 2.3ms, el servo se sitúa en un extremo y si la anchura es de 0.3ms se sitúa en el opuesto.
-        ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/controlservo.jpg)
+     ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/controlservo.jpg)
 
 <img width="259" alt="screenshot 2018-06-07 at 12 15 45" src="https://user-images.githubusercontent.com/24497588/41115319-c1612b3e-6a4c-11e8-97ab-3ea0186c84c5.png">
 
@@ -36,48 +36,48 @@ Esta cámara no cuenta con memoria FIFO, por lo cual esta será implementada y d
 
      la cámara proporciona imágenes de 8 bits de fotograma completo, submuestreados o en ventana en una amplia 
      gama de formatos, controlados a través de la interfaz de bus de cámara en serie (SCCB).
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/CAMARA%20OV7670DS.jpg)
+     ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/CAMARA%20OV7670DS.jpg)
 
 
 ## Descripción Diagrama estructural  (in/out)
 SERVOMOTOR SG90
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/bloqueservos.jpg)
+     ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/bloqueservos.jpg)
 
 CAMARA 
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Funcionalcamara.png)
+    ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Funcionalcamara.png)
 
 FIFO
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/fifo.png)
+    ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/fifo.png)
 
 ## Descripción de la caja Funcional  (in/out)
 
 SERVOMOTOR SG90
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servo.png)
+    ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servo.png)
 
 CÁMARA OV7670
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/camara.png)
+    ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/camara.png)
 
 Conexión mediante puente Wishbone
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/wishbourne.png)
+     ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/wishbourne.png)
 **
 ## Dirección Procesador LM32
 Cámara
 
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/MEMORIAC.png)
+     ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/MEMORIAC.png)
 
 Servo Motores
 
-![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/MEMOP.png)
+    ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/MEMOP.png)
 
 
 
 
 ## Cronograma De Trabajo
-![](https://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/crono.jpeg)
+     ![](https://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/crono.jpeg)
 
