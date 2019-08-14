@@ -36,39 +36,33 @@ Esta cámara no cuenta con memoria FIFO, por lo cual esta será implementada y d
      la cámara proporciona imágenes de 8 bits de fotograma completo, submuestreados o en ventana en una amplia 
      gama de formatos, controlados a través de la interfaz de bus de cámara en serie (SCCB).
 
- ![](https://githttps://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/mont.jpeghub.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/CAMARA%20OV7670DS.jpg)
+  ![](https://githttps://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/mont.jpeghub.com/ltherreraro/CubeRubik/blob/master/HW/03GRUPO3/03document/CAMARA%20OV7670DS.jpg)
 
 
 ## Descripción Diagrama estructural  (in/out)
 SERVOMOTOR SG90
-  ![]
-(https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/bloqueservos.jpg)
+   ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/bloqueservos.jpg)
 
 CAMARA 
 
-  ![]
-(https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Funcionalcamara.png)
+   ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/Funcionalcamara.png)
 
 FIFO
 
-  ![]
-(https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/fifo.png)
+   ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/fifo.png)
 
 ## Descripción de la caja Funcional  (in/out)
 
 SERVOMOTOR SG90
 
-  ![]
-(https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servo.png)
+   ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/servo.png)
 
 CÁMARA OV7670
 
-  ![]
-(https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/camara.png)
+   ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/camara.png)
 
 Conexión mediante puente Wishbone
-  ![]
-(https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/wishbourne.png)
+   ![](https://github.com/ltherreraro/CubeRubik/blob/master/HW/01GRUPO1/03document/wishbourne.png)
 **
 ## Dirección Procesador LM32
 Cámara
@@ -82,7 +76,7 @@ Servo Motores
 
 
 
-
+https://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/mont.jpeg
 ## Cronograma De Trabajo
    ![](https://github.com/ltherreraro/Proyecto_Sena_Cubo/blob/master/02INFORMACION/crono.jpeg)
 
